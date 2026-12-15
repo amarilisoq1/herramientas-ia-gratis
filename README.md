@@ -1,4 +1,4 @@
-# 🧰 Herramientas de IA gratis para emprendedoras
+# 🧰 Herramientas de IA gratis para emprendedores
 
 **Por Ama · _Ama lo explica_**
 
@@ -12,7 +12,7 @@ Una lista práctica, en español, de herramientas de inteligencia artificial que
 
 1. Busca la categoría de lo que quieres crear.
 2. Abre la herramienta y empieza con su plan gratis.
-3. Usa los [prompts listos para copiar](prompts/prompts-emprendedoras.md).
+3. Usa los [prompts listos para copiar](prompts/prompts-para-emprender.md).
 4. Si una herramienta salió en un video, su guía paso a paso está en [guías](guias/README.md).
 
 ---
@@ -80,7 +80,7 @@ Cada episodio de **_Ama lo explica_** tiene su guía en PDF. Encuéntralas en la
 ## ⚠️ Importante
 
 - Los planes gratis **cambian a menudo**. Antes de empezar, revisa los límites actuales en la página de cada herramienta.
-- No compartas contraseñas ni datos de tus clientas con ninguna IA.
+- No compartas contraseñas ni datos de tus clientes con ninguna IA.
 - Revisa siempre lo que la IA crea antes de publicarlo, sobre todo si recibe pagos o datos personales.
 
 ---

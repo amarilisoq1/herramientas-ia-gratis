@@ -8,14 +8,14 @@ Copia, pega y cambia lo que está entre [corchetes].
 
 **Página de tu negocio**
 ```
-Crea una página web de una sola página para mi negocio [nombre], que vende [productos o servicios] a [tu clienta ideal] en [ciudad o país].
+Crea una página web de una sola página para mi negocio [nombre], que vende [productos o servicios] a [tu cliente ideal] en [ciudad o país].
 Incluye: portada con frase principal, sección de servicios con precios, testimonios, preguntas frecuentes y un botón de WhatsApp.
 Colores: [color 1], [color 2] y [color 3]. Estilo: [moderno, elegante, juvenil...]. Todo el texto en español.
 ```
 
 **Calculadora de precios**
 ```
-Crea una calculadora para mi negocio de [tipo de negocio]. La clienta escoge [opciones, por ejemplo: producto, tamaño, cantidad] y ve el precio total al momento.
+Crea una calculadora para mi negocio de [tipo de negocio]. El cliente escoge [opciones, por ejemplo: producto, tamaño, cantidad] y ve el precio total al momento.
 Precios: [lista de precios]. Añade un botón para enviarme la cotización por WhatsApp. Diseño limpio y fácil de usar en el celular.
 ```
 
@@ -53,7 +53,7 @@ Crea una foto de producto profesional de [describe tu producto] sobre un fondo [
 
 **Plan de contenido**
 ```
-Soy [qué haces] y le vendo a [tu clienta ideal]. Créame un plan de 30 días para Instagram con: tema del día, formato (reel, carrusel o historia), gancho de los primeros 3 segundos y llamada a la acción.
+Soy [qué haces] y le vendo a [tu cliente ideal]. Créame un plan de 30 días para Instagram con: tema del día, formato (reel, carrusel o historia), gancho de los primeros 3 segundos y llamada a la acción.
 ```
 
 **Guion de Reel o Short**
