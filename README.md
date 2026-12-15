@@ -1,10 +1,12 @@
 # 🧰 Herramientas de IA gratis para emprendedores
 
-**Por Ama · _Ama lo explica_**
+**Un proyecto de 🧪 Ama Lab · Amarilis Ocasio**
 
 Una lista práctica, en español, de herramientas de inteligencia artificial que puedes usar **gratis** para crear tu página web, tu app, tus diseños, tus videos y tu contenido. No necesitas saber programar.
 
-> 💜 Si esto te sirve, sígueme en Instagram y YouTube como **[@TU_USUARIO](https://instagram.com/TU_USUARIO)**: cada semana Mini Ama explica una herramienta nueva con su guía paso a paso.
+**Ama Lab** es mi laboratorio creativo: soy diseñadora y aquí experimento con herramientas de IA, vibe coding y desarrollo en mi día a día. Pruebo, creo en vivo y documento lo que funciona (y lo que no) para que tú lo puedas aplicar en tu negocio.
+
+> 💜 Si esto te sirve, sígueme en Instagram y YouTube como **[@TU_USUARIO](https://instagram.com/TU_USUARIO)**. En la serie **_Ama lo explica_**, Mini Ama explica cada semana una herramienta nueva con su guía paso a paso.
 
 ---
 
