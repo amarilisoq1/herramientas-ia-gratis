@@ -8,4 +8,4 @@ Aquí vive la guía en PDF de cada episodio. Si llegaste desde un video, busca s
 | 2 | No tienes que saber programar para crear tu app | _Muy pronto_ |
 | 3 | Primero el plan, después el prompt | _Muy pronto_ |
 
-> 💜 ¿Quieres saber cuándo sale la próxima? Sígueme como **[@TU_USUARIO](https://instagram.com/TU_USUARIO)**.
+> 💜 ¿Quieres saber cuándo sale la próxima? Sígueme como **[@amarilisocasio_](https://instagram.com/amarilisocasio_)**.

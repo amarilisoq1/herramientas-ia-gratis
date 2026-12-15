@@ -6,7 +6,7 @@ Una lista práctica, en español, de herramientas de inteligencia artificial que
 
 **Ama Lab** es mi laboratorio creativo: soy diseñadora y aquí experimento con herramientas de IA, vibe coding y desarrollo en mi día a día. Pruebo, creo en vivo y documento lo que funciona (y lo que no) para que tú lo puedas aplicar en tu negocio.
 
-> 💜 Si esto te sirve, sígueme en Instagram y YouTube como **[@TU_USUARIO](https://instagram.com/TU_USUARIO)**. En la serie **_Ama lo explica_**, Mini Ama explica cada semana una herramienta nueva con su guía paso a paso.
+> 💜 Si esto te sirve, sígueme en Instagram y YouTube como **[@amarilisocasio_](https://instagram.com/amarilisocasio_)**. En la serie **_Ama lo explica_**, Mini Ama explica cada semana una herramienta nueva con su guía paso a paso.
 
 ---
 
