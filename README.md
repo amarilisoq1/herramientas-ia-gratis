@@ -79,6 +79,10 @@ Describe lo que quieres en español y la IA lo construye.
 
 Cada episodio de **_Ama lo explica_** tiene su guía en PDF. Encuéntralas en la carpeta [guías](guias/README.md).
 
+## 🧰 Ama Lab AI Toolkit · Recursos gratuitos
+
+- **001 — [Deathnote + Roadmap + Artifact Review](guias/001-deathnote-roadmap/)**: guía PDF, prompt maestro y plantillas para organizar proyectos con IA.
+
 ## ⚠️ Importante
 
 - Los planes gratis **cambian a menudo**. Antes de empezar, revisa los límites actuales en la página de cada herramienta.
