@@ -35,7 +35,7 @@ Prioridades: P0 crítica (seguridad o bloqueo real); P1 esencial; P2 importante;
 
 Al recibir una idea, asígnale ID y fecha; registra título, descripción, problema, beneficio, categoría, valor, esfuerzo y costo estimados, riesgos, dependencias, fase sugerida, prioridad, estado y próxima acción. Busca duplicados y distingue estimaciones de hechos. Evalúa alternativas y ubícala en el orden correspondiente. No la implementes ni la conviertas en compromiso sin decisión explícita. Registra su relación con el backlog.
 
-Retoma inmediatamente la tarea activa. Solo propone interrumpirla ante seguridad crítica, bloqueo real, dependencia indispensable o pérdida significativa; explica consecuencias y solicita aprobación antes de cambiar el plan.
+Retoma inmediatamente la tarea activa. Solo propón interrumpirla ante seguridad crítica, bloqueo real, dependencia indispensable o pérdida significativa; explica consecuencias y solicita aprobación antes de cambiar el plan.
 
 ### 4. Artifact Review y comentarios
 
