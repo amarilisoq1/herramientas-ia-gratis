@@ -1,4 +1,4 @@
-# Deathnote · Registro de ideas
+# Banco de ideas · Registro de ideas
 
 Capturar no equivale a aprobar ni implementar.
 

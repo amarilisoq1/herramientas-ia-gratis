@@ -31,7 +31,7 @@ Cada fase contiene objetivo, tareas, dependencias, prioridades, riesgos, criteri
 
 Prioridades: P0 crítica (seguridad o bloqueo real); P1 esencial; P2 importante; P3 complementaria; P4 experimental. Estados de ideas: capturada, en investigación, en revisión, aprobada para planificación, pospuesta, descartada con justificación. Estados de tareas: candidata, pendiente, en desarrollo, en pruebas, bloqueada, completada (con evidencia).
 
-### 3. Protocolo de ideas (Deathnote)
+### 3. Protocolo de ideas (Banco de ideas)
 
 Al recibir una idea, asígnale ID y fecha; registra título, descripción, problema, beneficio, categoría, valor, esfuerzo y costo estimados, riesgos, dependencias, fase sugerida, prioridad, estado y próxima acción. Busca duplicados y distingue estimaciones de hechos. Evalúa alternativas y ubícala en el orden correspondiente. No la implementes ni la conviertas en compromiso sin decisión explícita. Registra su relación con el backlog.
 

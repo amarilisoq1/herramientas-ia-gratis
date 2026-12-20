@@ -81,7 +81,7 @@ Cada episodio de **_Ama lo explica_** tiene su guía en PDF. Encuéntralas en la
 
 ## 🧰 Ama Lab AI Toolkit · Recursos gratuitos
 
-- **001 — [Roadmap + Banco de ideas + Backlog + Artifact Review](guias/001-deathnote-roadmap/)** (v1.2): guía PDF de 11 páginas, prompt maestro y plantillas para organizar proyectos con IA. El Banco de ideas conserva el comando `DEATHNOTE`.
+- **001 — [Roadmap + Banco de ideas + Backlog + Artifact Review](guias/001-banco-de-ideas-roadmap/)** (v1.2): guía PDF de 11 páginas, prompt maestro y plantillas para organizar proyectos con IA. El Banco de ideas conserva el comando `DEATHNOTE`.
 
 ## ⚠️ Importante
 
