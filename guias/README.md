@@ -12,6 +12,6 @@ Aquí vive la guía en PDF de cada episodio. Si llegaste desde un video, busca s
 
 | Recurso | Material |
 |---|---|
-| 001 | [Deathnote + Roadmap + Artifact Review](001-deathnote-roadmap/) · [PDF](001-deathnote-roadmap/guia.pdf) · [Kit ZIP](001-deathnote-roadmap/ama-lab-toolkit-001.zip) |
+| 001 | [Roadmap + Banco de ideas + Backlog + Artifact Review (v1.2)](001-deathnote-roadmap/) · [PDF](001-deathnote-roadmap/guia.pdf) · [Kit ZIP](001-deathnote-roadmap/ama-lab-toolkit-001.zip) |
 
 > 💜 ¿Quieres saber cuándo sale la próxima? Sígueme en **[Instagram (@amarilisocasio_)](https://instagram.com/amarilisocasio_)** y en **[YouTube](https://www.youtube.com/@soyamarilisocasio)**.
